@@ -1,0 +1,39 @@
+Uhhh, Hello?
+Are you still here?
+
+You don't know me, and I don't know you.
+We are both strangers. Both of existence of time.
+
+This game opens a new world, a new dimension. 
+Once you leave, all the stuff you did is gone. 
+
+No saving. Nothing.
+
+Which is why in tonights episode, YOU. are the star.
+This is an experiment. An experiment on you.
+
+Of course, thats unless if you are my developer.
+Ghost, if you are here, please make this your worth while.
+
+All you have is a terminal. A blank terminal. Nothing else.
+Or do you?
+
+I guess all you can do, is simply explore. Until something happens.
+You have to do everything. There is no help. None.
+Not even a desktop for you to try and find therapy in.
+Just a terminal, waiting for a move.
+
+Tonights episode will lead you down a dark rabbit hole.
+A rabbit hole darker than some of the most notable psychological horror games out there.
+
+
+Good luck.
+
+Now where was I?
+Ohhh! The KNOB thing!
+All the key does is help encrypt user activity without tampering with any files.
+KNOB is dumb anyway.
+
+Bootloader Config--------------------------------------------------
+list_activities = no
+silent_boot = yes
