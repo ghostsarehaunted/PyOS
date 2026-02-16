@@ -1,7 +1,7 @@
 # PyOS
 A game that acts like an operating system.
 
-**NOTE:** Any changes or modifications that you wish to make, including pull requests should be done using the PyOS Community Edition repository. This is used to maintain stability. Any features that are heavily requested will be considered and possibily added in an update. Both versions are still free and open source. You may modify both versions for personal use.
+**NOTE:** Any features that are heavily requested will be considered and possibily added in an update. PyOS is free and open source. You may modify this for personal use.
 
 PyOS is a project that I began development on in early 2025. It is supposed to simulate a command line based operating system, featuring mini games, commands, and more!
 
