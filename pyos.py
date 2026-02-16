@@ -1,4 +1,5 @@
 # this has turned more into a passion project rather than a game, idk how I will continue it
+# Wanting to get this project started back up again, finally after all this time
 import os
 import math 
 import platform
@@ -11,13 +12,13 @@ drive2 = 'sda2'
 knobkey = "843yty4398y37rru73rwire84723"
 
 # about variables
-about_bootloader_version = "PyOS Bootloader V0.2.4.1"
-about_terminal_version = "PyOS Terminal 0.2.4.1"
+about_bootloader_version = "PyOS Bootloader V0.2.5.0"
+about_terminal_version = "PyOS Terminal 0.2.5.0"
 
 # fetch variables
-fetch_os_version = "PyOS V0.2.4.1"
-fetch_build_version = "Build Version: 0.2.4.1"
-fetch_kernel_version = "Kernel Version: 1.2.4.1"
+fetch_os_version = "PyOS V0.2.5.0"
+fetch_build_version = "Build Version: 0.2.5.0"
+fetch_kernel_version = "Kernel Version: 1.2.5.0"
 
 def clear_screen():
     # Determine the OS and run the appropriate command
@@ -49,7 +50,7 @@ if user_select_boot == "3":
         print("Booting into 'PyOS - Regular'")
         print("PyOS will remain open. Type 'exit' in the PyOS terminal to quit.")
 if user_select_boot == "2":
-    user_name = "User"
+    user_name = "Guest User"
     print("Welcome to PyOS!")
 else:
     user_name = input("What is your name? ")
@@ -115,6 +116,7 @@ def main():
             print("  welcome - Shows the welcome message.")
             print("  exit - Quit PyOS")
             print("  echo <text> - Repeat the text back")
+            print("  textedit - Opens PyOS' minimal text editor.")
             print("  pycalc - Opens the PyCalc calculator.")
             print("  countdown - Count time down in seconds.")
             print("  about - Shows information for PyOS.")
@@ -183,6 +185,13 @@ def main():
             print("Mainbox reads off anything you enter, even if the command does not exist.")
             print("1 = Pass | 0 = Fail/Unsuccessful/Unrecognized")
             print(rando_mainbox1)
+        # The text editor for pyos
+        elif command.lower() == "textedit":
+            user_text = input("Enter text here: ")
+            file_name = input("Enter what you want the file called (Do NOT add any extensions!!!): ")
+            with open(f'{file_name}.txt', 'w') as file:
+                file.write(user_text)
+        
         elif command.lower() == "mainterm purge_process == full 68c4!11a1 -g -q":
             print("ERROR OCCURED: Kernel killed - Error code 68dc")
             print("ERROR OCCURED: Kernel killed - Error code 11a1ded")
@@ -284,10 +293,13 @@ def main():
                 multi_total = multi_first * multi_second
                 print(f"Your total is {multi_total}.")
             if user_select_pycalc == "4":
-                div_first = float(input("Enter your first number: "))
-                div_second = float(input("Enter a second number: "))
-                div_total = div_first / div_second
-                print(f"Your total is {div_total}.")
+                try:
+                    div_first = float(input("Enter your first number: "))
+                    div_second = float(input("Enter a second number: "))
+                    div_total = div_first / div_second
+                    print(f"Your total is {div_total}.")
+                except ZeroDivisionError:
+                    print("You can not divide by zero. Please run the command again.")
             if user_select_pycalc == "5":
                 exp_first = float(input("Enter the base number: "))
                 exp_second = float(input("Enter the power you want to go by: "))
@@ -304,7 +316,7 @@ def main():
                 circumference = 2 * math.pi * radius
                 rounded_circumference = round(circumference, 3)
                 print(f"The circumference is {rounded_circumference}")
-                
+
         elif command.lower() == "fetch":
             print(fetch_os_version)
             print(fetch_build_version)
